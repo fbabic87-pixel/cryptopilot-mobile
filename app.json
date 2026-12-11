@@ -1,0 +1,18 @@
+{
+  "expo": {
+    "name": "CryptoPilot",
+    "slug": "cryptopilot",
+    "scheme": "cryptopilot",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "newArchEnabled": true,
+    "plugins": ["expo-router"],
+    "android": {
+      "package": "com.cryptopilot.app",
+      "adaptiveIcon": {
+        "backgroundColor": "#0B1020"
+      }
+    }
+  }
+}
